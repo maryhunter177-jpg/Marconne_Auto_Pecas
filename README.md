@@ -6,18 +6,17 @@ Sistema de gestão para oficina mecânica focado em simplicidade. Criado para or
 
 ## 📸 Visual do Sistema
 
-### Painel Administrativo (Kanban)
-![Painel Admin](./api/screenshots/paineladmin.png)
+![Painel Admin](./api/screenshots/painel-admin.png)
 
-### Fluxo de Atendimento e Clientes
-![Novo Atendimento](./api/screenshots/telanovoatendimento.png)
-![Cadastro de Clientes](./api/screenshots/cadastrosclientes.png)
+### Cadastro e Atendimento
+![Atendimento](./api/screenshots/tela-novo-atendimento.png)
+![Clientes](./api/screenshots/cadastrosclientes.png)
 
-### Gestão de Estoque
+### Estoque (Baixa Automática)
 ![Estoque](./api/screenshots/estoque-pecas.png)
 
-### Portal do Cliente (Acompanhamento)
-![Acompanhamento Cliente](./api/screenshots/acompanhamentocliente.png)
+### Portal do Cliente
+![Acompanhamento](./api/screenshots/acompanhamentocliente.png)
 
 ### Financeiro e Histórico
 ![Financeiro](./api/screenshots/financeiro.png)
