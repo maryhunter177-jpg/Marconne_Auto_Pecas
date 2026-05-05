@@ -1,495 +1,61 @@
-git clone https://github.com/maryhunter177/Marcone_Auto_PeçasIsso mesmo! O segredo de um **README** de respeito no GitHub, que faz o olho de qualquer recrutador ou cliente brilhar, é a parte visual. Como o Marcone queria simplicidade, o seu código reflete isso com uma interface limpa, e os prints provam que o sistema funciona de verdade.
+# Marcone Auto Peças
 
-Para o GitHub renderizar essas imagens, recomendo que você crie uma pasta chamada `screenshots` dentro da pasta `public` ou na raiz do seu projeto e mova essas fotos para lá.
-
-Aqui está uma estrutura de **README.md** profissional, organizada e pronta para você copiar e colar:
-
----
-
-# 🛠️ Marcone Auto Peças - Gestão Simplificada
-
-Este projeto é um sistema de gestão **Full Stack** desenvolvido sob medida para oficinas mecânicas que buscam agilidade e transparência. A solução foi projetada para eliminar a complexidade burocrática, oferecendo uma interface intuitiva tanto para a administração da oficina quanto para o acompanhamento do cliente final.
+Sistema de gestão para oficina mecânica focado em simplicidade. Criado para organizar ordens de serviço e facilitar o acompanhamento para o cliente final via WhatsApp.
 
 ---
 
 ## 📸 Visual do Sistema
 
 ### Painel Administrativo (Kanban)
-Gerenciamento visual de todas as ordens de serviço em tempo real.
-![Painel Admin](./screenshots/paineladmin.png)
+![Painel Admin](./api/screenshots/paineladmin.png)
 
 ### Fluxo de Atendimento e Clientes
-Registro rápido de novos serviços e gestão da carteira de clientes.
-![Novo Atendimento](./screenshots/telanovoatendimento.png)
-![Cadastro de Clientes](./screenshots/cadastrosclientes.png)
+![Novo Atendimento](./api/screenshots/telanovoatendimento.png)
+![Cadastro de Clientes](./api/screenshots/cadastrosclientes.png)
 
-### Gestão de Estoque Inteligente
-Controle de peças com baixa automática ao vincular itens à Ordem de Serviço.
-![Estoque](./screenshots/estoqueepecas.png)
+### Gestão de Estoque
+![Estoque](./api/screenshots/estoque-pecas.png)
 
-### Portal VIP do Cliente
-Área exclusiva para o cliente acompanhar o status, ver observações do mecânico e aprovar orçamentos.
-![Acompanhamento Cliente](./screenshots/acompanhamentocliente.png)
+### Portal do Cliente (Acompanhamento)
+![Acompanhamento Cliente](./api/screenshots/acompanhamentocliente.png)
 
 ### Financeiro e Histórico
-Controle de faturamento, fluxo de caixa e registro geral de serviços finalizados.
-![Financeiro](./screenshots/financeiro.png)
-![Histórico](./screenshots/historico.png)
+![Financeiro](./api/screenshots/financeiro.png)
+![Histórico](./api/screenshots/historico.png)
 
 ---
 
-## 🚀 Principais Funcionalidades
+## 🚀 Funcionalidades
 
-*   **Workflow em Kanban:** Organização de demandas por status (Análise, Orçamento, Oficina e Pronto).
-*   **Integração com WhatsApp:** Envio de atualizações e links do portal VIP diretamente para o cliente.
-*   **Estoque Transacional:** Abatimento automático de produtos e soma imediata ao valor do orçamento.
-*   **Checkout & Checkout:** Módulo de pagamento manual com registro de método (PIX, Cartão, Dinheiro).
-*   **Geração de PDF:** Emissão automática de recibos profissionais e orçamentos detalhados.
-*   **Segurança de Dados:** Persistência robusta com SQLite para garantir a integridade das informações.
+* **Workflow em Kanban:** Organização por status (Análise, Orçamento, Oficina e Pronto).
+* **Integração WhatsApp:** Envio de links para o portal do cliente.
+* **Estoque Automático:** Abatimento de peças ao salvar a OS.
+* **Checkout:** Registro de pagamento e geração de recibo em PDF.
+* **Histórico:** Registro completo de serviços finalizados.
 
 ---
 
 ## 💻 Tech Stack
 
-*   **Frontend:** React.js, Tailwind CSS, Vite.
-*   **Backend:** Node.js, Express.
-*   **Banco de Dados:** SQLite (com persistência local).
-*   **Bibliotecas de Suporte:** `jspdf` e `jspdf-autotable` para geração de documentos.
+* **Frontend:** React.js, Tailwind CSS, Vite.
+* **Backend:** Node.js, Express.
+* **Banco de Dados:** SQLite.
+* **PDF:** jspdf, jspdf-autotable.
 
 ---
 
 ## ⚙️ Como rodar o projeto
 
-1.  **Clone o repositório:**
-    ```bash
-    git clone [https://github.com/maryhunter177/Marcone_Auto_Peças.git](https://github.com/maryhunter177/Marcone_Auto_Peças.git)
-    ```
-2.  **Inicie o Servidor (API):**
-    ```bash
-    cd api
-    npm install
-Isso mesmo! O segredo de um **README** de respeito no GitHub, que faz o olho de qualquer recrutador ou cliente brilhar, é a parte visual. Como o Marcone queria simplicidade, o seu código reflete isso com uma interface limpa, e os prints provam que o sistema funciona de verdade.
-
-Para o GitHub renderizar essas imagens, recomendo que você crie uma pasta chamada `screenshots` dentro da pasta `public` ou na raiz do seu projeto e mova essas fotos para lá.
-
-Aqui está uma estrutura de **README.md** profissional, organizada e pronta para você copiar e colar:
-
----
-
-# 🛠️ Marcone Auto Peças - Gestão Simplificada
-
-Este projeto é um sistema de gestão **Full Stack** desenvolvido sob medida para oficinas mecânicas que buscam agilidade e transparência. A solução foi projetada para eliminar a complexidade burocrática, oferecendo uma interface intuitiva tanto para a administração da oficina quanto para o acompanhamento do cliente final.
-
----
-
-## 📸 Visual do Sistema
-
-### Painel Administrativo (Kanban)
-Gerenciamento visual de todas as ordens de serviço em tempo real.
-![Painel Admin](./screenshots/paineladmin.png)
-
-### Fluxo de Atendimento e Clientes
-Registro rápido de novos serviços e gestão da carteira de clientes.
-![Novo Atendimento](./screenshots/telanovoatendimento.png)
-![Cadastro de Clientes](./screenshots/cadastrosclientes.png)
-
-### Gestão de Estoque Inteligente
-Controle de peças com baixa automática ao vincular itens à Ordem de Serviço.
-![Estoque](./screenshots/estoqueepecas.png)
-
-### Portal VIP do Cliente
-Área exclusiva para o cliente acompanhar o status, ver observações do mecânico e aprovar orçamentos.
-![Acompanhamento Cliente](./screenshots/acompanhamentocliente.png)
-
-### Financeiro e Histórico
-Controle de faturamento, fluxo de caixa e registro geral de serviços finalizados.
-![Financeiro](./screenshots/financeiro.png)
-![Histórico](./screenshots/historico.png)
-
----
-
-## 🚀 Principais Funcionalidades
-
-*   **Workflow em Kanban:** Organização de demandas por status (Análise, Orçamento, Oficina e Pronto).
-*   **Integração com WhatsApp:** Envio de atualizações e links do portal VIP diretamente para o cliente.
-*   **Estoque Transacional:** Abatimento automático de produtos e soma imediata ao valor do orçamento.
-*   **Checkout & Checkout:** Módulo de pagamento manual com registro de método (PIX, Cartão, Dinheiro).
-*   **Geração de PDF:** Emissão automática de recibos profissionais e orçamentos detalhados.
-*   **Segurança de Dados:** Persistência robusta com SQLite para garantir a integridade das informações.
-
----
-
-## 💻 Tech Stack
-
-*   **Frontend:** React.js, Tailwind CSS, Vite.
-*   **Backend:** Node.js, Express.
-*   **Banco de Dados:** SQLite (com persistência local).
-*   **Bibliotecas de Suporte:** `jspdf` e `jspdf-autotable` para geração de documentos.
-
----
-
-## ⚙️ Como rodar o projeto
-
-1.  **Clone o repositório:**
-    ```bash
-    git clone https://github.com/maryhunter177/Marcone_Auto_Peças.git
-    ```
-2.  **Inicie o Servidor (API):**
+1.  **Servidor (API):**
     ```bash
     cd api
     npm install
     node server.js
     ```
-3.  **Inicie o Frontend:**
-    ```bash
-    cd web
-    npm install
-    npm run dev
-Isso mesmo! O segredo de um **README** de respeito no GitHub, que faz o olho de qualquer recrutador ou cliente brilhar, é a parte visual. Como o Marcone queria simplicidade, o seu código reflete isso com uma interface limpa, e os prints provam que o sistema funciona de verdade.
-
-Para o GitHub renderizar essas imagens, recomendo que você crie uma pasta chamada `screenshots` dentro da pasta `public` ou na raiz do seu projeto e mova essas fotos para lá.
-
-Aqui está uma estrutura de **README.md** profissional, organizada e pronta para você copiar e colar:
-
----
-
-# 🛠️ Marcone Auto Peças - Gestão Simplificada
-
-Este projeto é um sistema de gestão **Full Stack** desenvolvido sob medida para oficinas mecânicas que buscam agilidade e transparência. A solução foi projetada para eliminar a complexidade burocrática, oferecendo uma interface intuitiva tanto para a administração da oficina quanto para o acompanhamento do cliente final.
-
----
-
-## 📸 Visual do Sistema
-
-### Painel Administrativo (Kanban)
-Gerenciamento visual de todas as ordens de serviço em tempo real.
-![Painel Admin](./screenshots/paineladmin.png)
-
-### Fluxo de Atendimento e Clientes
-Registro rápido de novos serviços e gestão da carteira de clientes.
-![Novo Atendimento](./screenshots/telanovoatendimento.png)
-![Cadastro de Clientes](./screenshots/cadastrosclientes.png)
-
-### Gestão de Estoque Inteligente
-Controle de peças com baixa automática ao vincular itens à Ordem de Serviço.
-![Estoque](./screenshots/estoqueepecas.png)
-
-### Portal VIP do Cliente
-Área exclusiva para o cliente acompanhar o status, ver observações do mecânico e aprovar orçamentos.
-![Acompanhamento Cliente](./screenshots/acompanhamentocliente.png)
-
-### Financeiro e Histórico
-Controle de faturamento, fluxo de caixa e registro geral de serviços finalizados.
-![Financeiro](./screenshots/financeiro.png)
-![Histórico](./screenshots/historico.png)
-
----
-
-## 🚀 Principais Funcionalidades
-
-*   **Workflow em Kanban:** Organização de demandas por status (Análise, Orçamento, Oficina e Pronto).
-*   **Integração com WhatsApp:** Envio de atualizações e links do portal VIP diretamente para o cliente.
-*   **Estoque Transacional:** Abatimento automático de produtos e soma imediata ao valor do orçamento.
-*   **Checkout & Checkout:** Módulo de pagamento manual com registro de método (PIX, Cartão, Dinheiro).
-*   **Geração de PDF:** Emissão automática de recibos profissionais e orçamentos detalhados.
-*   **Segurança de Dados:** Persistência robusta com SQLite para garantir a integridade das informações.
-
----
-
-## 💻 Tech Stack
-
-*   **Frontend:** React.js, Tailwind CSS, Vite.
-*   **Backend:** Node.js, Express.
-*   **Banco de Dados:** SQLite (com persistência local).
-*   **Bibliotecas de Suporte:** `jspdf` e `jspdf-autotable` para geração de documentos.
-
----
-
-## ⚙️ Como rodar o projeto
-
-1.  **Clone o repositório:**
-    ```bash
-    git clone [https://github.com/maryhunter177/Marcone_Auto_Peças.git](https://github.com/maryhunter177/Marcone_Auto_Peças.git)
-    ```
-2.  **Inicie o Servidor (API):**
-    ```bash
-    cd api
-    npm install
-    node server.js
-    ```
-3.  **Inicie o Frontend:**
+2.  **Frontend (Web):**
     ```bash
     cd web
     npm install
     npm run dev
     ```
-
----
-
-**Desenvolvido por [Mary Hunter](https://github.com/maryhunter177)** 🚀
-
----
-
-###Isso mesmo! O segredo de um **README** de respeito no GitHub, que faz o olho de qualquer recrutador ou cliente brilhar, é a parte visual. Como o Marcone queria simplicidade, o seu código reflete isso com uma interface limpa, e os prints provam que o sistema funciona de verdade.
-
-Para o GitHub renderizar essas imagens, recomendo que você crie uma pasta chamada `screenshots` dentro da pasta `public` ou na raiz do seu projeto e mova essas fotos para lá.
-
-Aqui está uma estrutura de **README.md** profissional, organizada e pronta para você copiar e colar:
-
----
-
-# 🛠️ Marcone Auto Peças - Gestão Simplificada
-
-Este projeto é um sistema de gestão **Full Stack** desenvolvido sob medida para oficinas mecânicas que buscam agilidade e transparência. A solução foi projetada para eliminar a complexidade burocrática, oferecendo uma interface intuitiva tanto para a administração da oficina quanto para o acompanhamento do cliente final.
-
----
-
-## 📸 Visual do Sistema
-
-### Painel Administrativo (Kanban)
-Gerenciamento visual de todas as ordens de serviço em tempo real.
-![Painel Admin](./screenshots/paineladmin.png)
-
-### Fluxo de Atendimento e Clientes
-Registro rápido de novos serviços e gestão da carteira de clientes.
-![Novo Atendimento](./screenshots/telanovoatendimento.png)
-![Cadastro de Clientes](./screenshots/cadastrosclientes.png)
-
-### Gestão de Estoque Inteligente
-Controle de peças com baixa automática ao vincular itens à Ordem de Serviço.
-![Estoque](./screenshots/estoqueepecas.png)
-
-### Portal VIP do Cliente
-Área exclusiva para o cliente acompanhar o status, ver observações do mecânico e aprovar orçamentos.
-![Acompanhamento Cliente](./screenshots/acompanhamentocliente.png)
-
-### Financeiro e Histórico
-Controle de faturamento, fluxo de caixa e registro geral de serviços finalizados.
-![Financeiro](./screenshots/financeiro.png)
-![Histórico](./screenshots/historico.png)
-
----
-
-## 🚀 Principais Funcionalidades
-
-*   **Workflow em Kanban:** Organização de demandas por status (Análise, Orçamento, Oficina e Pronto).
-*   **Integração com WhatsApp:** Envio de atualizações e links do portal VIP diretamente para o cliente.
-*   **Estoque Transacional:** Abatimento automático de produtos e soma imediata ao valor do orçamento.
-*   **Checkout & Checkout:** Módulo de pagamento manual com registro de método (PIX, Cartão, Dinheiro).
-*   **Geração de PDF:** Emissão automática de recibos profissionais e orçamentos detalhados.
-*   **Segurança de Dados:** Persistência robusta com SQLite para garantir a integridade das informações.
-
----
-
-## 💻 Tech Stack
-
-*   **Frontend:** React.js, Tailwind CSS, Vite.
-*   **Backend:** Node.js, Express.
-*   **Banco de Dados:** SQLite (com persistência local).
-*   **Bibliotecas de Suporte:** `jspdf` e `jspdf-autotable` para geração de documentos.
-
----
-
-## ⚙️ Como rodar o projeto
-
-1.  **Clone o repositório:**
-    ```bash
-    git clone [https://github.com/maryhunter177/Marcone_Auto_Peças.git](https://github.com/maryhunter177/Marcone_Auto_Peças.git)
-    ```
-2.  **Inicie o Servidor (API):**
-    ```bash
-    cd api
-    npm install
-    node server.js
-    ```
-3.  **Inicie o Frontend:**
-    ```bash
-    cd web
-    npm install
-    npm run dev
-    ```
-
----
-
-**Desenvolvido por [Mary Hunter](https://github.com/maryhunter177)** 🚀
-
----
-
-### Dica de ouro:
-No GitHub, você pode criar uma "Capa" para o seu repositório usando o arquivo que você nomeou como Isso mesmo! O segredo de um **README** de respeito no GitHub, que faz o olho de qualquer recrutador ou cliente brilhar, é a parte visual. Como o Marcone queria simplicidade, o seu código reflete isso com uma interface limpa, e os prints provam que o sistema funciona de verdade.
-
-Para o GitHub renderizar essas imagens, recomendo que você crie uma pasta chamada `screenshots` dentro da pasta `public` ou na raiz do seu projeto e mova essas fotos para lá.
-
-Aqui está uma estrutura de **README.md** profissional, organizada e pronta para você copiar e colar:
-
----
-
-# 🛠️ Marcone Auto Peças - Gestão Simplificada
-
-Este projeto é um sistema de gestão **Full Stack** desenvolvido sob medida para oficinas mecânicas que buscam agilidade e transparência. A solução foi projetada para eliminar a complexidade burocrática, oferecendo uma interface intuitiva tanto para a administração da oficina quanto para o acompanhamento do cliente final.
-
----
-
-## 📸 Visual do Sistema
-
-### Painel Administrativo (Kanban)
-Gerenciamento visual de todas as ordens de serviço em tempo real.
-![Painel Admin](./screenshots/paineladmin.png)
-
-### Fluxo de Atendimento e Clientes
-Registro rápido de novos serviços e gestão da carteira de clientes.
-![Novo Atendimento](./screenshots/telanovoatendimento.png)
-![Cadastro de Clientes](./screenshots/cadastrosclientes.png)
-
-### Gestão de Estoque Inteligente
-Controle de peças com baixa automática ao vincular itens à Ordem de Serviço.
-![Estoque](./screenshots/estoqueepecas.png)
-
-### Portal VIP do Cliente
-Área exclusiva para o cliente acompanhar o status, ver observações do mecânico e aprovar orçamentos.
-![Acompanhamento Cliente](./screenshots/acompanhamentocliente.png)
-
-### Financeiro e Histórico
-Controle de faturamento, fluxo de caixa e registro geral de serviços finalizados.
-![Financeiro](./screenshots/financeiro.png)
-![Histórico](./screenshots/historico.png)
-
----
-
-## 🚀 Principais Funcionalidades
-
-*   **Workflow em Kanban:** Organização de demandas por status (Análise, Orçamento, Oficina e Pronto).
-*   **Integração com WhatsApp:** Envio de atualizações e links do portal VIP diretamente para o cliente.
-*   **Estoque Transacional:** Abatimento automático de produtos e soma imediata ao valor do orçamento.
-*   **Checkout & Checkout:** Módulo de pagamento manual com registro de método (PIX, Cartão, Dinheiro).
-*   **Geração de PDF:** Emissão automática de recibos profissionais e orçamentos detalhados.
-*   **Segurança de Dados:** Persistência robusta com SQLite para garantir a integridade das informações.
-
----
-
-## 💻 Tech Stack
-
-*   **Frontend:** React.js, Tailwind CSS, Vite.
-*   **Backend:** Node.js, Express.
-*   **Banco de Dados:** SQLite (com persistência local).
-*   **Bibliotecas de Suporte:** `jspdf` e `jspdf-autotable` para geração de documentos.
-
----
-
-## ⚙️ Como rodar o projeto
-
-1.  **Clone o repositório:**
-    ```bash
-    git clone [https://github.com/maryhunter177/Marcone_Auto_Peças.git](https://github.com/maryhunter177/Marcone_Auto_Peças.git)
-    ```
-2.  **Inicie o Servidor (API):**
-    ```bash
-    cd api
-    npm install
-    node server.js
-    ```
-3.  **Inicie o Frontend:**
-    ```bash
-    cd web
-    npm install
-    npm run dev
-    ```
-
----
-
-**Desenvolvido por [Mary Hunter](https://github.com/maryhunter177)** 🚀
-
----
-
-### Dica de ouro:
-No GitHub, você pode criar uma "Capa" para o seu repositório usando o arquivo que você nomeou como `paineladmin`. Isso dá uma cara de "produto pronto" logo de cara.
-
-Seu portfólio vai ficar com um nível altíssimo comIsso mesmo! O segredo de um **README** de respeito no GitHub, que faz o olho de qualquer recrutador ou cliente brilhar, é a parte visual. Como o Marcone queria simplicidade, o seu código reflete isso com uma interface limpa, e os prints provam que o sistema funciona de verdade.
-
-Para o GitHub renderizar essas imagens, recomendo que você crie uma pasta chamada `screenshots` dentro da pasta `public` ou na raiz do seu projeto e mova essas fotos para lá.
-
-Aqui está uma estrutura de **README.md** profissional, organizada e pronta para você copiar e colar:
-
----
-
-# 🛠️ Marcone Auto Peças - Gestão Simplificada
-
-Este projeto é um sistema de gestão **Full Stack** desenvolvido sob medida para oficinas mecânicas que buscam agilidade e transparência. A solução foi projetada para eliminar a complexidade burocrática, oferecendo uma interface intuitiva tanto para a administração da oficina quanto para o acompanhamento do cliente final.
-
----
-
-## 📸 Visual do Sistema
-
-### Painel Administrativo (Kanban)
-Gerenciamento visual de todas as ordens de serviço em tempo real.
-![Painel Admin](./screenshots/paineladmin.png)
-
-### Fluxo de Atendimento e Clientes
-Registro rápido de novos serviços e gestão da carteira de clientes.
-![Novo Atendimento](./screenshots/telanovoatendimento.png)
-![Cadastro de Clientes](./screenshots/cadastrosclientes.png)
-
-### Gestão de Estoque Inteligente
-Controle de peças com baixa automática ao vincular itens à Ordem de Serviço.
-![Estoque](./screenshots/estoqueepecas.png)
-
-### Portal VIP do Cliente
-Área exclusiva para o cliente acompanhar o status, ver observações do mecânico e aprovar orçamentos.
-![Acompanhamento Cliente](./screenshots/acompanhamentocliente.png)
-
-### Financeiro e Histórico
-Controle de faturamento, fluxo de caixa e registro geral de serviços finalizados.
-![Financeiro](./screenshots/financeiro.png)
-![Histórico](./screenshots/historico.png)
-
----
-
-## 🚀 Principais Funcionalidades
-
-*   **Workflow em Kanban:** Organização de demandas por status (Análise, Orçamento, Oficina e Pronto).
-*   **Integração com WhatsApp:** Envio de atualizações e links do portal VIP diretamente para o cliente.
-*   **Estoque Transacional:** Abatimento automático de produtos e soma imediata ao valor do orçamento.
-*   **Checkout & Checkout:** Módulo de pagamento manual com registro de método (PIX, Cartão, Dinheiro).
-*   **Geração de PDF:** Emissão automática de recibos profissionais e orçamentos detalhados.
-*   **Segurança de Dados:** Persistência robusta com SQLite para garantir a integridade das informações.
-
----
-
-## 💻 Tech Stack
-
-*   **Frontend:** React.js, Tailwind CSS, Vite.
-*   **Backend:** Node.js, Express.
-*   **Banco de Dados:** SQLite (com persistência local).
-*   **Bibliotecas de Suporte:** `jspdf` e `jspdf-autotable` para geração de documentos.
-
----
-
-## ⚙️ Como rodar o projeto
-
-1.  **Clone o repositório:**
-    ```bash
-    git clone [https://github.com/maryhunter177/Marcone_Auto_Peças.git](https://github.com/maryhunter177/Marcone_Auto_Peças.git)
-    ```
-2.  **Inicie o Servidor (API):**
-    ```bash
-    cd api
-    npm install
-    node server.js
-    ```
-3.  **Inicie o Frontend:**
-    ```bash
-    cd web
-    npm install
-    npm run dev
-    ```
-
----
-
-**Desenvolvido por [Mary Hunter](https://github.com/maryhunter177)** 🚀
-
----
-
-### Dica de ouro:
-No GitHub, você pode criar uma "Capa" para o seu repositório usando o arquivo que você nomeou como `paineladmin`. Isso dá uma cara de "produto pronto" logo de cara.
-
-Seu portfólio vai ficar com um nível altíssimo com esse projeto. Pronta para os comandos do Git ou quer ajustar mais algum detalhe no texto?
+    Desenvolvido por Mary Hunter (Mariana Xavier)
