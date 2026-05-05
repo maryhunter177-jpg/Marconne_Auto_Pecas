@@ -1,0 +1,10 @@
+# Ignorar dependências
+node_modules/
+api/node_modules/
+web/node_modules/
+
+# Ignorar arquivos do VS Code
+.vscode/
+
+# Ignorar o banco de dados (opcional - se quiser que o recrutador veja o banco pronto, pode deixar, mas o comum é ignorar)
+# *.sqlite
